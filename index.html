@@ -1,0 +1,34 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="description" content="İsim ve tarih takibi: uzak tarih yeşil, yaklaşan sarı, gelen kırmızı.">
+<title>Tarih Takip</title>
+<link rel="icon" href="icon.svg"><link rel="manifest" href="manifest.webmanifest">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<div id="login" hidden></div>
+<div id="shell" hidden>
+  <nav id="rail" aria-label="Menü"></nav>
+  <div id="page">
+    <header id="top">
+      <button class="icon" data-act="view" data-v="list" aria-label="Listeye dön" id="back"></button>
+      <span id="crumb"></span>
+      <label id="search"><span id="searchIcon"></span><input id="q" type="search" placeholder="Kayıtlarda ara" aria-label="Kayıtlarda ara"></label>
+      <button id="filterBtn" data-act="filter" aria-label="Filtrele ve sırala"></button>
+      <button class="create" data-act="add">Kayıt ekle</button>
+    </header>
+    <div id="banner"></div>
+    <main id="main"></main>
+  </div>
+  <div id="dock"></div>
+</div>
+<div id="pop" hidden></div>
+<dialog id="dlg"></dialog>
+<div id="toast" role="status" aria-live="polite"></div>
+<noscript>Bu uygulama için JavaScript gerekli.</noscript>
+<script type="module" src="app.js"></script>
+</body>
+</html>
